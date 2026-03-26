@@ -1,0 +1,45 @@
+:root {
+  --dsws-max-width: min(96vw, 1800px);
+  --dsws-message-max-width: min(92vw, 1400px);
+  --dsws-wide-gap: clamp(16px, 2vw, 32px);
+}
+
+[data-dsws-root="true"] {
+  width: min(100%, var(--dsws-max-width)) !important;
+  max-width: var(--dsws-max-width) !important;
+}
+
+[data-dsws-root="true"][data-dsws-center="true"] {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+[data-dsws-root="true"] textarea,
+[data-dsws-root="true"] [contenteditable="true"] {
+  max-width: none !important;
+}
+
+[data-dsws-fluid="true"] {
+  max-width: none !important;
+  width: 100% !important;
+}
+
+[data-dsws-message="true"] {
+  width: min(100%, var(--dsws-message-max-width)) !important;
+  max-width: var(--dsws-message-max-width) !important;
+}
+
+[data-dsws-root="true"] .ds-virtual-list-items {
+  padding-left: clamp(24px, 3vw, 96px) !important;
+  padding-right: clamp(24px, 3vw, 96px) !important;
+}
+
+[data-dsws-root="true"] .ds-virtual-list-visible-items,
+[data-dsws-root="true"] .ds-message {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+body[data-dsws-ready="true"] {
+  overflow-x: hidden;
+}
