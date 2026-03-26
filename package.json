@@ -1,0 +1,9 @@
+{
+  "name": "deepseek-widescreen-extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Chrome extension that widens DeepSeek chat layouts on large screens.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
